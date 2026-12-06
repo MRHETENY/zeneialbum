@@ -1,0 +1,41 @@
+<!--
+File: album.html
+Author: Márton Róbert Hetény
+Copyright: 2026, Márton Róbert Hetény
+Group: II-E
+Date: 2026-12-06
+Github: https://github.com/MRHETENY/zeneialbum
+Licenc: MIT
+-->
+
+<h2>Albumok</h2>
+
+<table class="table table-info table-striped mt-3">
+  <thead>
+    <tr>
+      <th>Előadó</th>
+      <th>Cím</th>
+      <th>Év</th>
+      <th>Műfaj</th>
+      <th>Hossz</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for(album of albumok; track album.cim) {
+      <tr>
+        <td>{{ album.eloado }}</td>
+        <td>
+          {{ album.cim }}
+          @if(album.hossz > 50) {
+            <span class="badge bg-danger ms-1">Dupla album</span>
+          }
+        </td>
+        <td>{{ album.ev }}</td>
+        <td>{{ album.mufaj }}</td>
+        <td>{{ album.hossz }} perc</td>
+      </tr>
+    }
+  </tbody>
+</table>
+
+<p>Összes hossz: {{ osszesHossz }}</p>
