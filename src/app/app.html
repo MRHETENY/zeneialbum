@@ -1,0 +1,30 @@
+<!--
+File: app.html
+Author: Márton Róbert Hetény
+Copyright: 2026, Márton Róbert Hetény
+Group: II-E
+Date: 2026-12-06
+Github: https://github.com/MRHETENY/zeneialbum
+Licenc: MIT
+-->
+
+<nav class="navbar navbar-expand navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" routerLink="/home">Zeneialbum</a>
+    <ul class="navbar-nav">
+      <li class="nav-item">
+        <a class="nav-link" routerLink="/home">Főoldal</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" routerLink="/album">Albumok</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" routerLink="/about">Névjegy</a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<div class="container mt-4">
+  <router-outlet></router-outlet>
+</div>
